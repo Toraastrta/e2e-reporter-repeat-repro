@@ -1,0 +1,8 @@
+{
+  "name": "e2e-reporter-repeat-repro",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "e2e": "0.26.1"
+  }
+}
